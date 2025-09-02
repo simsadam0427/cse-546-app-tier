@@ -1,0 +1,6 @@
+torch==1.13.1
+torchvision==0.14.1
+Pillow==9.4.0
+asyncio==3.4.3
+boto3==1.26.77
+botocore==1.29.77
